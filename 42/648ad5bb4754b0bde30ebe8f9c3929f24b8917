@@ -1,0 +1,47 @@
+apps/desktop/src/app/chat/composer/compact-controls-sheet.test.tsx
+  s_0b9218019769b7::t_19cb1ed30ea231 20,225-229,262-268
+apps/desktop/src/app/chat/composer/workspace-controls.test.tsx
+  s_0b9218019769b7::t_efffb478aa1658 4-5,8-10,43-44,77-78,115-121,134-187,213-215
+apps/desktop/src/app/shell/approval-mode-menu.tsx
+  s_0b9218019769b7::t_ec3d3cb688eac3 27,30,32,36,90,117,140-144,148-152,157,190
+apps/desktop/src/app/shell/approval-owner.ts
+  s_2525d98c69c205::t_f9e1094e3f46ea 6-10,12,15,27,82-150
+apps/desktop/src/i18n/ar_chrome.ts
+  s_c87ecfdee981e8::t_d5ae345775a49f 514-518
+apps/desktop/src/i18n/types.ts
+  s_c87ecfdee981e8::t_4069e91052e0e5 3956-3959
+gateway/session_config.py
+  s_0b9218019769b7::t_0758776b9534a6 88,93-99,115-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "42648ad5bb4754b0bde30ebe8f9c3929f24b8917",
+  "prompts": {},
+  "sessions": {
+    "s_0b9218019769b7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "36bab4f4-e87b-4ac4-9604-3fa7bbcd8fbd",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "yuxuan.weng <wengyx@trip.com>"
+    },
+    "s_2525d98c69c205": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c4da24cf-72ef-4999-814f-9f4be68619e4",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "yuxuan.weng <wengyx@trip.com>"
+    },
+    "s_c87ecfdee981e8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25961-5152-73e2-afd0-44e791013abf",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "yuxuan.weng <wengyx@trip.com>"
+    }
+  }
+}
